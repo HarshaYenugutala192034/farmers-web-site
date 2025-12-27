@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodBridge - Request Food</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">FoodBridge</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="donate.html" class="nav-link">Donate Food</a></li>
+                <li><a href="request.html" class="nav-link active-link">Request Food</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+                <li><a href="register.html" class="nav-link">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="request-page" class="page-content request-page">
+            <h2>Request Food</h2>
+            <form id="requestForm" class="form-container">
+                <div class="form-group">
+                    <label for="requesterName">Your Name / Organization Name:</label>
+                    <input type="text" id="requesterName" name="requesterName" required>
+                </div>
+                <div class="form-group">
+                    <label for="requesterEmail">Your Email:</label>
+                    <input type="email" id="requesterEmail" name="requesterEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="recipientType">Recipient Type:</label>
+                    <select id="recipientType" name="recipientType" required>
+                        <option value="">Select Type</option>
+                        <option value="beggars">Beggars</option>
+                        <option value="oldAgeHome">Old Age Home</option>
+                        <option value="roadsidePeople">Roadside People</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="requestedItems">Requested Food Items:</label>
+                    <textarea id="requestedItems" name="requestedItems" rows="3" placeholder="e.g., Cooked meals, Bread, Vegetables. Please specify quantities if possible." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="deliveryLocation">Delivery Location:</label>
+                    <textarea id="deliveryLocation" name="deliveryLocation" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="contactNumberRequest">Contact Number:</label>
+                    <input type="tel" id="contactNumberRequest" name="contactNumber" required>
+                </div>
+                <button type="submit" class="button primary">Submit Request</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; <span id="currentYear"></span> FoodBridge. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

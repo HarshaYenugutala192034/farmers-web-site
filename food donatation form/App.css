@@ -1,0 +1,42 @@
+.App {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.App-header {
+  background-color: #4CAF50;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.App-header h1 {
+  margin: 0;
+}
+.App-header nav button {
+  background-color: #388E3C;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+   margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+.App-header nav button:hover {
+  background-color: #2E7D32;
+}
+.App-main {
+  flex-grow: 1;
+  padding: 20px;
+}
+.App-footer {
+  background-color: #333;
+  color: white;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: auto;
+}
